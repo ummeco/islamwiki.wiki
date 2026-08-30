@@ -4,19 +4,19 @@ Islam.wiki is a community-maintained knowledge base. This page explains how to c
 
 ## Content types you can contribute
 
-- Corrections to existing Hadith text or grading
-- Missing translations for existing content
-- New article drafts on Islamic topics
-- Biographical information for scholars not yet in the database
-- Corrections to isnad chains or narrator information
-- Translation improvements
+*   Corrections to existing Hadith text or grading
+*   Missing translations for existing content
+*   New article drafts on Islamic topics
+*   Biographical information for scholars not yet in the database
+*   Corrections to isnad chains or narrator information
+*   Translation improvements
 
 ## How to submit a correction
 
-1. Visit the page you want to correct on [islam.wiki](https://islam.wiki)
-2. Click the "Suggest edit" button (requires a free account)
-3. Make your change and add a brief explanation with your source
-4. Submit — a moderator will review and approve
+1.  Visit the page you want to correct on [islam.wiki](https://islam.wiki)
+2.  Click the "Suggest edit" button (requires a free account)
+3.  Make your change and add a brief explanation with your source
+4.  Submit — a moderator will review and approve
 
 For corrections with scholarly sources, include the source in the edit note (e.g., "Grading per al-Albani in Silsilah al-Sahihah, no. 123").
 
@@ -33,29 +33,30 @@ New accounts start at Trust Level 0 — all edits go to a review queue. After a 
 
 ## Content standards
 
-All content follows Ahl us-Sunnah wal-Jamaah methodology. See [[Theological-Guidelines]] for the full standards.
+All content follows Ahl us-Sunnah wal-Jamaah methodology. See \[\[Theological-Guidelines]] for the full standards.
 
 Key rules:
-- Primary sources (Quran, Hadith) take precedence over secondary sources
-- Grading must cite a specific scholar and source, not general consensus
-- Articles should be neutral and descriptive, not polemical
-- Unverified claims should be clearly marked as such
+
+*   Primary sources (Quran, Hadith) take precedence over secondary sources
+*   Grading must cite a specific scholar and source, not general consensus
+*   Articles should be neutral and descriptive, not polemical
+*   Unverified claims should be clearly marked as such
 
 ## Adding a new scholar biography
 
 If you want to add a scholar not yet in the database:
 
-1. Check that they are not already listed under a different name spelling
-2. Create a new entry via the "Add scholar" form on the People section
-3. Required fields: full name (Arabic), full name (transliterated), generation (Sahabi/Tabi/Tabi' al-Tabi'in), death date (Hijri)
-4. Recommended: birth year, key teachers, key students, major works, brief bio
+1.  Check that they are not already listed under a different name spelling
+2.  Create a new entry via the "Add scholar" form on the People section
+3.  Required fields: full name (Arabic), full name (transliterated), generation (Sahabi/Tabi/Tabi' al-Tabi'in), death date (Hijri)
+4.  Recommended: birth year, key teachers, key students, major works, brief bio
 
 ## Code contributions
 
-For code contributions (features, bug fixes, UI improvements), see [[Contributing]].
+For code contributions (features, bug fixes, UI improvements), see \[\[Contributing]].
 
 ## See Also
 
-- [[Theological-Guidelines]] -- content methodology and standards
-- [[Content-Sources]] -- how source material is sourced and structured
-- [[Multilingual]] -- how to contribute translations
+*   \[\[Theological-Guidelines]] -- content methodology and standards
+*   \[\[Content-Sources]] -- how source material is sourced and structured
+*   \[\[Multilingual]] -- how to contribute translations

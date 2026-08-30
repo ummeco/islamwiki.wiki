@@ -21,17 +21,15 @@ Islam.wiki supports multiple languages for both the UI and content. Arabic is al
 | Somali | `so` | Medium |
 | Bengali | `bn` | Medium |
 
-Languages will be added as translations are sourced and verified. Community contributions are welcome — see [[Contributors]].
+Languages will be added as translations are sourced and verified. Community contributions are welcome — see \[\[Contributors]].
 
 ## URL structure
 
 Language is indicated by URL prefix for non-default locales:
 
-```
-/en/quran/al-fatiha     (explicit English — same as /quran/al-fatiha)
-/ar/quran/al-fatiha     (Arabic UI + Arabic-primary display)
-/id/quran/al-fatiha     (Indonesian)
-```
+    /en/quran/al-fatiha     (explicit English — same as /quran/al-fatiha)
+    /ar/quran/al-fatiha     (Arabic UI + Arabic-primary display)
+    /id/quran/al-fatiha     (Indonesian)
 
 The default locale (`en`) requires no prefix. All pages are accessible without a language prefix and default to English.
 
@@ -62,5 +60,5 @@ All content pages include `hreflang` alternate link tags for available translati
 
 ## See Also
 
-- [[Content-Sources]] -- what content is available per language
-- [[Contributors]] -- how to contribute translations
+*   \[\[Content-Sources]] -- what content is available per language
+*   \[\[Contributors]] -- how to contribute translations

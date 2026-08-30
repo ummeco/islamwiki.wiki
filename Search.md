@@ -16,36 +16,34 @@ Islam.wiki uses [Meilisearch](https://www.meilisearch.com) for full-text search 
 
 ### hadith index
 
-- `text_en` (weighted highest)
-- `text_ar`
-- `narrator`
-- `collection` (filterable)
-- `grade` (filterable)
-- `book_name`
+*   `text_en` (weighted highest)
+*   `text_ar`
+*   `narrator`
+*   `collection` (filterable)
+*   `grade` (filterable)
+*   `book_name`
 
-### quran_ayahs index
+### quran\_ayahs index
 
-- `text_en` (all translations, weighted highest)
-- `text_ar`
-- `surah_name_en`
-- `surah_number` (filterable)
-- `juz` (filterable)
+*   `text_en` (all translations, weighted highest)
+*   `text_ar`
+*   `surah_name_en`
+*   `surah_number` (filterable)
+*   `juz` (filterable)
 
 ### people index
 
-- `name_en` (weighted highest)
-- `name_ar`
-- `bio_summary`
-- `generation` (filterable: `sahabi`, `tabi`, `tabi_tabi`)
-- `era`
+*   `name_en` (weighted highest)
+*   `name_ar`
+*   `bio_summary`
+*   `generation` (filterable: `sahabi`, `tabi`, `tabi_tabi`)
+*   `era`
 
 ## Filter allowlist
 
 Meilisearch filter expressions are validated against an explicit allowlist in the application layer. Only the following attributes can be used as filter parameters:
 
-```
-collection, grade, surah_number, juz, generation, language, category
-```
+    collection, grade, surah_number, juz, generation, language, category
 
 Attempts to filter on unlisted attributes are rejected before reaching Meilisearch. This blocks geo-coordinate attack vectors and protects internal metadata fields.
 
@@ -57,9 +55,7 @@ Default Meilisearch ranking rules apply, with `exactness` elevated for name sear
 
 Search is handled server-side via a Next.js API route. Clients do not connect to Meilisearch directly.
 
-```
-GET /api/search?q=<query>&type=<hadith|ayah|people|books|articles>&page=<n>
-```
+    GET /api/search?q=<query>&type=<hadith|ayah|people|books|articles>&page=<n>
 
 Response format:
 
@@ -91,6 +87,6 @@ cd islamwiki/web && pnpm run index
 
 ## See Also
 
-- [[Content-Sources]] -- what is indexed
-- [[API-Reference]] -- full API endpoint reference
-- [[Architecture]] -- system architecture
+*   \[\[Content-Sources]] -- what is indexed
+*   \[\[API-Reference]] -- full API endpoint reference
+*   \[\[Architecture]] -- system architecture

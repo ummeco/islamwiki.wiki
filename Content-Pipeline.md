@@ -11,20 +11,22 @@ All texts are used with proper licensing or under public domain. Content licensi
 ## Data Structure
 
 ### Quran
-- `data/quran/surahs.json` -- surah metadata (name, revelation type, ayah count)
-- `data/quran/ayahs/` -- per-surah ayah files with Arabic text
-- `data/quran/tafsir/` -- tafsir entries keyed by surah:ayah
-- `data/quran/translators.json` -- available translations metadata
+
+*   `data/quran/surahs.json` -- surah metadata (name, revelation type, ayah count)
+*   `data/quran/ayahs/` -- per-surah ayah files with Arabic text
+*   `data/quran/tafsir/` -- tafsir entries keyed by surah:ayah
+*   `data/quran/translators.json` -- available translations metadata
 
 ### Hadith
-- `data/hadith/collections.json` -- collection metadata
-- `data/hadith/{collection}/` -- per-collection directories
-  - `meta.json` -- books and chapter structure
-  - `{book-number}.json` -- individual hadith with Arabic, English, grading
+
+*   `data/hadith/collections.json` -- collection metadata
+*   `data/hadith/{collection}/` -- per-collection directories
+    *   `meta.json` -- books and chapter structure
+    *   `{book-number}.json` -- individual hadith with Arabic, English, grading
 
 ## Adding New Content
 
-1. Create or modify scripts in `scripts/`
-2. Run the data pipeline to generate JSON
-3. Validate output against the expected schema
-4. Commit the updated data files
+1.  Create or modify scripts in `scripts/`
+2.  Run the data pipeline to generate JSON
+3.  Validate output against the expected schema
+4.  Commit the updated data files

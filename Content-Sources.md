@@ -14,7 +14,7 @@ Islam.wiki sources all content from authoritative Islamic text databases. All li
 | Ibn Kathir tafsir | Full Quran | Largest classical tafsir; Arabic + English |
 | Al-Jalalayn tafsir | Full Quran | Concise classical tafsir |
 
-Additional translations are available per language (see [[Multilingual]]).
+Additional translations are available per language (see \[\[Multilingual]]).
 
 ## Hadith Collections
 
@@ -43,9 +43,9 @@ Books are displayed with Arabic original and English translation side by side wh
 
 Biographical data covers 1,075 scholars across three generations:
 
-- **Sahabah** (Companions of the Prophet)
-- **Tabi'un** (Those who met the Companions)
-- **Tabi' al-Tabi'in** (Those who met the Tabi'un)
+*   **Sahabah** (Companions of the Prophet)
+*   **Tabi'un** (Those who met the Companions)
+*   **Tabi' al-Tabi'in** (Those who met the Tabi'un)
 
 Each entry includes: full name in Arabic and English, birth/death dates in Hijri and Gregorian, regions of travel, teachers, students, and significant contributions.
 
@@ -61,10 +61,10 @@ All Islamic primary sources (Quran text, classical Hadith collections, classical
 
 ## Adding Content
 
-See [[Contributors]] for the process of proposing new content or corrections. Code contributors see [[Contributing]].
+See \[\[Contributors]] for the process of proposing new content or corrections. Code contributors see \[\[Contributing]].
 
 ## See Also
 
-- [[Cross-References]] -- how Quran and Hadith entries link to each other
-- [[Multilingual]] -- language coverage per content type
-- [[Search]] -- how content is indexed
+*   \[\[Cross-References]] -- how Quran and Hadith entries link to each other
+*   \[\[Multilingual]] -- language coverage per content type
+*   \[\[Search]] -- how content is indexed

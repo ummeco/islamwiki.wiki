@@ -2,8 +2,8 @@
 
 ## Prerequisites
 
-- Node.js 20+
-- pnpm (`npm install -g pnpm`)
+*   Node.js 20+
+*   pnpm (`npm install -g pnpm`)
 
 ## Setup
 
@@ -31,7 +31,8 @@ pnpm test:e2e          # E2E tests (Playwright)
 ## Data
 
 All content data lives in `web/data/`:
-- `quran/` -- surah metadata, ayah texts, translations, tafsir
-- `hadith/` -- collection metadata, books, individual hadith with grading
+
+*   `quran/` -- surah metadata, ayah texts, translations, tafsir
+*   `hadith/` -- collection metadata, books, individual hadith with grading
 
 The data files are JSON and are checked into the repository.

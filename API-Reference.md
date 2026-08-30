@@ -84,7 +84,7 @@ Returns a single hadith entry.
 
 ### `GET /api/search`
 
-Full-text search across all content types. See [[Search]] for full documentation.
+Full-text search across all content types. See \[\[Search]] for full documentation.
 
 **Query parameters:**
 
@@ -96,9 +96,9 @@ Full-text search across all content types. See [[Search]] for full documentation
 
 ## Rate limits
 
-Public API: 120 requests per minute per IP. For bulk data needs, see [[Content-Sources]] — the raw data files are available directly from the repository.
+Public API: 120 requests per minute per IP. For bulk data needs, see \[\[Content-Sources]] — the raw data files are available directly from the repository.
 
 ## See Also
 
-- [[Search]] -- search index structure and filter options
-- [[Content-Sources]] -- raw data availability
+*   \[\[Search]] -- search index structure and filter options
+*   \[\[Content-Sources]] -- raw data availability

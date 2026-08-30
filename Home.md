@@ -8,18 +8,18 @@ A comprehensive Islamic knowledge base. Quran, Hadith, classical books, biograph
 
 ## Quick links
 
-- [[Getting-Started]] -- set up local development
-- [[Architecture]] -- how the platform is built
-- [[Features]] -- full feature list with status
-- [[Content-Sources]] -- Quran corpora, Hadith collections, and books used
-- [[Search]] -- Meilisearch integration and index structure
-- [[API-Reference]] -- public API endpoints
-- [[Multilingual]] -- current and planned language support
-- [[Cross-References]] -- how Quran and Hadith entries link to each other
-- [[Contributors]] -- how to add or edit content
-- [[Changelog]] -- release history
-- [[Theological-Guidelines]] -- content standards and methodology
-- [[Contributing]] -- code contribution guide
+*   \[\[Getting-Started]] -- set up local development
+*   \[\[Architecture]] -- how the platform is built
+*   \[\[Features]] -- full feature list with status
+*   \[\[Content-Sources]] -- Quran corpora, Hadith collections, and books used
+*   \[\[Search]] -- Meilisearch integration and index structure
+*   \[\[API-Reference]] -- public API endpoints
+*   \[\[Multilingual]] -- current and planned language support
+*   \[\[Cross-References]] -- how Quran and Hadith entries link to each other
+*   \[\[Contributors]] -- how to add or edit content
+*   \[\[Changelog]] -- release history
+*   \[\[Theological-Guidelines]] -- content standards and methodology
+*   \[\[Contributing]] -- code contribution guide
 
 ## About
 
@@ -27,12 +27,12 @@ Islam.wiki provides authentic Islamic scholarship in an accessible, searchable f
 
 The platform includes:
 
-- Full Quran with Arabic, multiple translations, and tafsir (Ibn Kathir, Al-Jalalayn)
-- All major Hadith collections (Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasai, Ibn Majah, Muwatta, Musnad Ahmad, and more) with grading and isnad visualization
-- Classical Islamic books and scholarly works
-- 1,075+ scholar biographies covering Sahabah, Tabi'un, and Tabi' al-Tabi'in
-- Seerah timeline with interactive map
-- Encyclopedic articles on Islamic topics, sects, and historical events
+*   Full Quran with Arabic, multiple translations, and tafsir (Ibn Kathir, Al-Jalalayn)
+*   All major Hadith collections (Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasai, Ibn Majah, Muwatta, Musnad Ahmad, and more) with grading and isnad visualization
+*   Classical Islamic books and scholarly works
+*   1,075+ scholar biographies covering Sahabah, Tabi'un, and Tabi' al-Tabi'in
+*   Seerah timeline with interactive map
+*   Encyclopedic articles on Islamic topics, sects, and historical events
 
 ## Content scope
 

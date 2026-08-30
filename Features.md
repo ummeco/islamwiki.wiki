@@ -33,7 +33,7 @@
 | Scholar database (1,075 entries) | Done |
 | Tabi'un and Tabi' al-Tabi'in coverage | Done |
 | Password reset (email via AWS SES) | Done |
-| XSS hardening (DOMPurify v3.10 + sanitize.ts FORCE_BODY) | Done |
+| XSS hardening (DOMPurify v3.10 + sanitize.ts FORCE\_BODY) | Done |
 | JSON-LD safe escaping (8 schema types) | Done |
 | Meilisearch filter allowlist (blocks geo-attack vectors) | Done |
 | JWT JWKS verification (jose) + user-id header propagation | Done |
